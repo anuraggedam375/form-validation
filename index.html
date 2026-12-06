@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form with Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">GET STARTED</div>
+    <h1>Create your account</h1>
+    <p class="intro">Fill in the details below to create your account.</p>
+
+    <form id="signupForm" novalidate>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Anurag Gedam" autocomplete="name">
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password">
+        <small class="hint">Use at least 8 characters, including a letter and a number.</small>
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">Confirm password</label>
+        <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Enter your password again" autocomplete="new-password">
+        <small class="error" id="confirmPasswordError"></small>
+      </div>
+
+      <label class="terms">
+        <input id="terms" type="checkbox">
+        <span>I agree to the terms and conditions.</span>
+      </label>
+      <small class="error terms-error" id="termsError"></small>
+
+      <button type="submit">Create account</button>
+      <p class="success" id="successMessage" role="status"></p>
+    </form>
+    <p class="footnote">Demo project · Your details are checked in this browser only.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
